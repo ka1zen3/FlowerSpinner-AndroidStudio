@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">BRCExer4</string>
+    <string-array name="version">
+        <item>Rose</item>
+        <item>Tulip</item>
+        <item>Sunflower</item>
+        <item>Alstroemeria</item>
+        <item>Lily</item>
+        <item>Orchid</item>
+        <item>Daisy</item>
+        <item>Lavender</item>
+    </string-array>
+
+    <string name="rose">
+    The rose is a woody perennial flowering plant of the genus Rosa,
+    in the family Rosaceae. Known for its vibrant colors and rich fragrance,
+    the rose is often associated with love and romance. With thousands of cultivars,
+    roses come in a variety of shades including red, pink, yellow, and white.
+</string>
+
+    <string name="tulips">
+    Tulips are spring-blooming perennial flowers belonging to the genus Tulipa.
+    These bulbous plants are known for their cup-shaped, vibrant-colored flowers
+    that symbolize love, renewal, and elegance. Tulips come in a wide range of
+    colors and are particularly popular in gardens and floral arrangements.
+</string>
+
+    <string name="sunflower">
+    The sunflower (Helianthus annuus) is a large, bright yellow flower known for its
+    heliotropic nature, where it follows the movement of the sun. Sunflowers are
+    valued for their beauty, as well as their seeds, which are widely consumed as a
+    snack or used to produce sunflower oil.
+</string>
+
+    <string name="alstroemeria">
+    Alstroemeria, also known as the Peruvian lily or lily of the Incas, is a
+    perennial flower native to South America. It is admired for its striking,
+    multicolored blooms that symbolize friendship and devotion. Alstroemeria flowers
+    come in various shades, including pink, orange, yellow, and purple.
+</string>
+
+    <string name="lily">
+    Lilies belong to the Liliaceae family and are native to temperate regions
+        of the Northern Hemisphere. They symbolize purity and refined beauty
+        and have been used in religious and cultural traditions for centuries.
+        These flowers are often associated with devotion and motherhood, making
+        them a popular choice for celebrations and memorials. Lilies come in
+        various colors, each with different meanings—white for purity, pink for
+        admiration, and orange for passion. Their trumpet-shaped petals are not
+        only visually stunning but also emit a strong, pleasant fragrance. Due to
+        their elegance, they are widely used in floral arrangements and perfumes.
+</string>
+
+    <string name="orchid">
+    Orchids are part of the Orchidaceae family, one of the largest plant families
+        with over 25,000 species. They represent love, luxury, beauty, and strength
+        and have been cultivated for centuries for their exotic appearance.
+        They come in a variety of colors, each symbolizing different meanings—purple for admiration, white for elegance,
+        and yellow for friendship. Their long-lasting blooms and intricate petal patterns
+        make them highly sought-after in floral decorations.
+</string>
+
+    <string name="daisy">
+    Daisies belong to the Asteraceae family and are native to Europe and North America.
+        They are well known for their bright white petals and yellow centers, symbolizing
+        innocence and purity. These cheerful flowers bloom in spring and summer, thriving
+        in meadows, gardens, and even roadsides. Daisies open their petals during the day
+        and close them at night, a phenomenon known as nyctinasty.
+</string>
+
+    <string name="lavender">
+    Lavender is known for its calming and healing properties. Its soothing fragrance is widely used in aromatherapy. The plant’s purple flowers also attract bees and butterflies.
+</string>
+
+</resources>
